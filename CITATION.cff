@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the proofs or computational witnesses."
+type: software
+title: "Erdős #64 — Power-of-two cycles in mixed block replacements"
+authors:
+  - given-names: Nicolas Fernando
+    family-names: Martini
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+date-released: "2026-12-30"
+license: Apache-2.0
